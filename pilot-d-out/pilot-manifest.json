@@ -1,0 +1,313 @@
+{
+  "release_pair": {
+    "frontend": "6181f35eed5e98b4e846b41753ca7346ad5f2ae1",
+    "content": "e7619663d949d9ceaadd252060394b66b466fb45"
+  },
+  "routes": [
+    {
+      "slug": "start-here/what-is-zec-and-zcash",
+      "kind": "critical-fulldoc",
+      "mod": "zcashBasicsGuide",
+      "fn": "rewriteZcashBasicsGuide",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "Zcash Basics vs Zcash Basics"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "16 vs 16"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZEC_and_Zcash.md vs https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZEC_and_Zcash.md"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "476bd69248278d54",
+      "baseline_edit_url_preserved_in_fn": true,
+      "snapshot_exists": true,
+      "snapshot_equals_baseline": true,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "010b9e3cee8a96cd",
+      "candidate_file": "pilot-d-out/Start_Here/What_is_ZEC_and_Zcash.md"
+    },
+    {
+      "slug": "start-here/zcash-monetary-policy",
+      "kind": "critical-fulldoc",
+      "mod": "monetaryPolicyGuide",
+      "fn": "rewriteMonetaryPolicyGuide",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "Zcash Monetary Policy vs Zcash Monetary Policy"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "21 vs 21"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Monetary_Policy.md vs https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Monetary_Policy.md"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "3fdb56cd2aafc27f",
+      "baseline_edit_url_preserved_in_fn": true,
+      "snapshot_exists": false,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "3fdb56cd2aafc27f",
+      "candidate_file": "pilot-d-out/Start_Here/Zcash_Monetary_Policy.md"
+    },
+    {
+      "slug": "using-zcash/metamask-snap",
+      "kind": "critical-glue",
+      "mod": "metamaskSnap",
+      "fn": "rewriteMetamaskSnap",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "MetaMask Zcash Snap Integration Guide vs MetaMask Zcash Snap Integration Guide"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "6 vs 6"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "10 vs 10"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md vs https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "da21974bf705200d",
+      "baseline_edit_url_preserved_in_fn": true,
+      "snapshot_exists": false,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "585b292a830b0cde",
+      "candidate_file": "pilot-d-out/Using_Zcash/Metamask_Snap.md"
+    },
+    {
+      "slug": "using-zcash/payment-processors",
+      "kind": "critical-marker",
+      "mod": "paymentProcessorsGuide",
+      "fn": "rewritePaymentProcessorsGuide",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "Zcash Payment Processors vs Zcash Payment Processors"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "25 vs 25"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md vs https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "8608b9d641a271a7",
+      "baseline_edit_url_preserved_in_fn": true,
+      "snapshot_exists": false,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "8608b9d641a271a7",
+      "candidate_file": "pilot-d-out/Using_Zcash/Payment_Processors.md"
+    },
+    {
+      "slug": "zcash-organizations/zodl",
+      "kind": "critical-org",
+      "mod": "zodlPage",
+      "fn": "rewriteZodlPage",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "ZODL vs ZODL"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "23 vs 23"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "null vs null"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "db05e06a78478223",
+      "baseline_edit_url_preserved_in_fn": false,
+      "snapshot_exists": true,
+      "snapshot_equals_baseline": true,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "089b97511f5d6e80",
+      "candidate_file": "pilot-d-out/Zcash_Organizations/ZODL.md"
+    },
+    {
+      "slug": "contribute/contributing-guide",
+      "kind": "normal",
+      "mod": "contributingGuide",
+      "fn": "rewriteContributingGuide",
+      "checks": [
+        {
+          "name": "h1",
+          "ok": true,
+          "detail": "Contributing to ZecHub vs Contributing to ZecHub"
+        },
+        {
+          "name": "heading_anchor_inventory",
+          "ok": true,
+          "detail": "identical"
+        },
+        {
+          "name": "image_urls",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "link_urls",
+          "ok": true,
+          "detail": "30 vs 30"
+        },
+        {
+          "name": "marker_payload_bytes",
+          "ok": true,
+          "detail": "0 vs 0"
+        },
+        {
+          "name": "edit_badge_url",
+          "ok": true,
+          "detail": "https://github.com/zechub/zechub/edit/main/site/contribute/Contributing_Guide.md vs https://github.com/zechub/zechub/edit/main/site/contribute/Contributing_Guide.md"
+        },
+        {
+          "name": "front_matter_position",
+          "ok": true,
+          "detail": "false vs false"
+        }
+      ],
+      "green": true,
+      "raw_sha": "6ecdc421ff20fbf6",
+      "baseline_edit_url_preserved_in_fn": true,
+      "snapshot_exists": true,
+      "snapshot_equals_baseline": true,
+      "candidate_equals_baseline": true,
+      "candidate_sha": "2c1c2e612be7ce06",
+      "candidate_file": "pilot-d-out/contribute/Contributing_Guide.md"
+    }
+  ],
+  "oracle_green": true,
+  "generated_at": "2026-12-22T05:46:04.575Z"
+}

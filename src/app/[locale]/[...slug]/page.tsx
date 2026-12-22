@@ -6477,7 +6477,8 @@ export default async function Page(props: {
   }
 
   if (slug.join("/") === "using-zcash/metamask-snap" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewriteMetamaskSnap(processedMarkdown);
+    // PILOT D: dispatch removed — migrated md carries the served content
+    // (pilot oracle GREEN, release pair 6181f35eed/e7619663d9)
   }
   if (slug.join("/") === "zcash-use-cases/accept-payments-as-a-merchant" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteMerchantGuide(processedMarkdown);
@@ -6510,7 +6511,7 @@ export default async function Page(props: {
     processedMarkdown = rewriteSignInGuide(processedMarkdown);
   }
   if (slug.join("/") === "using-zcash/payment-processors" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewritePaymentProcessorsGuide(processedMarkdown);
+    // PILOT D: dispatch removed (pilot oracle GREEN)
   }
   if (slug.join("/") === "glossary-and-faqs/zcash-library" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteZcashLibrary(processedMarkdown);
@@ -6633,13 +6634,13 @@ export default async function Page(props: {
     processedMarkdown = rewriteZalletGuide(processedMarkdown);
   }
   if (slug.join("/") === "start-here/zcash-monetary-policy" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewriteMonetaryPolicyGuide(processedMarkdown);
+    // PILOT D: dispatch removed (pilot oracle GREEN — rewrite was already bailing)
   }
   if (slug.join("/") === "start-here/network-upgrades" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteNetworkUpgradesGuide(processedMarkdown);
   }
   if (slug.join("/") === "start-here/what-is-zec-and-zcash" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewriteZcashBasicsGuide(processedMarkdown);
+    // PILOT D: dispatch removed (pilot oracle GREEN)
   }
   if (slug.join("/") === "zcash-tech/zk-snarks" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteZkSnarksGuide(processedMarkdown);
@@ -6663,7 +6664,7 @@ export default async function Page(props: {
     processedMarkdown = rewriteZkavPage(processedMarkdown);
   }
   if (slug.join("/").toLowerCase() === "zcash-organizations/zodl" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewriteZodlPage(processedMarkdown);
+    // PILOT D: dispatch removed (pilot oracle GREEN)
   }
   if (slug.join("/") === "zcash-organizations/zcash-foundation" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteZcashFoundationPage(processedMarkdown);
@@ -6729,7 +6730,7 @@ export default async function Page(props: {
     processedMarkdown = rewriteHelpBuildGuide(processedMarkdown);
   }
   if (slug.join("/") === "contribute/contributing-guide" && locale === routing.defaultLocale && processedMarkdown) {
-    processedMarkdown = rewriteContributingGuide(processedMarkdown);
+    // PILOT D: dispatch removed (pilot oracle GREEN)
   }
   if (slug.join("/") === "contribute/style-guide" && locale === routing.defaultLocale && processedMarkdown) {
     processedMarkdown = rewriteStyleGuide(processedMarkdown);
